@@ -3,8 +3,10 @@ Welcome to the extract-subtitles wiki!
 ## Normal usage
 
 ```bash
-./extract_subtitles.py --help # program opts. like -lang eng -crop '(x,y)(w,h)'
+./extract_subtitles.py --help # program opts. like -lang eng -crop '0(x,y)[w,h]'
 ```
+
+> __NOTE__: all documents below will use `(x,y)(w,h)` as an synonym for `0(x,y)[w,h]`
 
 Extract subtitle, then convert to SRT file (you can use subtitle editor / [srt](https://pypi.org/project/srt/) tool then)
 
